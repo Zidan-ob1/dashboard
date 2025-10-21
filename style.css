@@ -1,0 +1,73 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: white;
+            padding: 60px 40px;
+            color: #000;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .subtitle {
+            font-size: 1.5em;
+            font-weight: 400;
+        }
+
+        .section-title {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .menu-list {
+            list-style: none;
+            max-width: 600px;
+        }
+
+        .menu-list li {
+            margin-bottom: 20px;
+        }
+
+        .menu-list a {
+            color: #000;
+            text-decoration: none;
+            font-size: 1.2em;
+            display: block;
+            transition: opacity 0.2s;
+        }
+
+        .menu-list a:hover {
+            opacity: 0.5;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 40px 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .section-title {
+                font-size: 1.5em;
+            }
+
+            .menu-list a {
+                font-size: 1.1em;
+            }
+        }
